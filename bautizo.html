@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bautizo de Damian</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+
+<body>
+  <!-- Reproductor de música HTML5 con autoplay desde servidor -->
+  <audio id="background-music" autoplay loop preload="auto">
+    <!-- You'll Be in My Heart - Piano Cover (Phil Collins) -->
+    <source src="https://files.catbox.moe/1fbvhq.mp3" type="audio/mpeg">
+    <!-- Fallback por si acaso -->
+    <source src="https://cdn.pixabay.com/download/audio/2022/08/02/audio_d47c6531d3.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+  </audio>
+  <div class="carta-bautizo">
+    <div class="carta-header">
+      <div class="decoracion-esquina top-left">❦</div>
+      <div class="decoracion-esquina top-right">❦</div>
+      <h1 class="titulo-principal">Bautizo de Damian</h1>
+      <div class="linea-decorativa"></div>
+      <p class="subtitulo">Un nuevo camino de fe comienza</p>
+    </div>
+
+    <div class="carta-cuerpo">
+      <div class="detalles">
+        <!-- Ceremonia Religiosa (Primero) -->
+        <div class="detalle-item">
+          <span class="icono-grande">⛪</span>
+          <p class="titulo-detalle">Ceremonia Religiosa</p>
+          <a href="https://maps.app.goo.gl/afAdcCKSVvhDtKbK6?g_st=aw" target="_blank" class="ubicacion-link-texto">
+            Iglesia de San Lorenzo Tuzantlan
+          </a>
+        </div>
+
+        <!-- Fecha y Hora (Separados con iconos personalizados) -->
+        <div class="detalle-item">
+          <div class="fecha-hora-container">
+            <!-- Fila Fecha -->
+            <div class="dato-fila">
+              <!-- Icono Calendario Personalizado ENE 24 -->
+              <div class="icono-custom-calendario">
+                <div class="cal-mes">ENE</div>
+                <div class="cal-dia">24</div>
+              </div>
+              <p>Sábado 24 de Enero, 2026</p>
+            </div>
+
+            <!-- Fila Hora -->
+            <div class="dato-fila">
+              <span class="icono-dato">⏰</span>
+              <p>11:30 AM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="frase-final">
+        <p>"Que la luz de Dios ilumine siempre mi camino"</p>
+      </div>
+      <p class="mensaje-agradecimiento">Gracias por acompañarnos en este momento especial</p>
+      <div class="decoracion-floral">✨ ❦ ✨</div>
+      <div class="decoracion-esquina bottom-left">❦</div>
+      <div class="decoracion-esquina bottom-right">❦</div>
+    </div>
+
+    <div class="carta-footer">
+      <div class="linea-decorativa small"></div>
+    </div>
+  </div>
+
+  <script src="js/music.js"></script>
+</body>
+
+</html>
